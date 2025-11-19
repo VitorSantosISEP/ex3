@@ -1,8 +1,8 @@
-Algoritmo de SOMA
+Algoritmo de Subtração
 
-Digte os dois numeros que pretende somar.
+Digte os dois numeros que pretende subtrair por ordem do maior pro menor.
 ler(n1, n2)
 
-soma = n1 + n2
+sub = n1 - n2
 
-escrever(A soma de n1 + n2 é soma)
+escrever(A subtração de n1 - n2 é sub)
