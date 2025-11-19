@@ -1,0 +1,8 @@
+Algoritmo de SOMA
+
+Digte os dois numeros que pretende somar.
+ler(n1, n2)
+
+soma = n1 + n2
+
+escrever(A soma de n1 + n2 é soma)
